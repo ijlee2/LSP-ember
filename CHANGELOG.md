@@ -1,5 +1,11 @@
 # LSP-ember
 
+## 0.6.2
+
+### Patch Changes
+
+- [#17](https://github.com/ijlee2/LSP-ember/pull/17) Registered @glint/tsserver-plugin with LSP-typescript on start, so that LSP-typescript finds the plugin in the server's install directory ([@rchl](https://github.com/rchl))
+
 ## 0.6.1
 
 ### Patch Changes
