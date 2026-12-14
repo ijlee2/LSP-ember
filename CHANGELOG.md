@@ -1,5 +1,11 @@
 # LSP-ember
 
+## 0.7.0
+
+### Minor Changes
+
+- [#19](https://github.com/ijlee2/LSP-ember/pull/19) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 0.6.2
 
 ### Patch Changes
