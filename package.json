@@ -22,12 +22,12 @@
     "release:prepare": "changeset version"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.1.0",
+    "@changesets/cli": "^3.2.0",
     "@ijlee2-frontend-configs/changesets": "^3.0.4",
-    "@ijlee2-frontend-configs/prettier": "^3.5.0",
-    "prettier": "^3.10.1"
+    "@ijlee2-frontend-configs/prettier": "^3.5.2",
+    "prettier": "^3.10.2"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": "22.* || >= 24"
   }
